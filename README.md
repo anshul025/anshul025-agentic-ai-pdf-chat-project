@@ -139,6 +139,14 @@ ollama pull llama3
 5. Run the app
 uvicorn app:app --reload
 
+👨‍💻 Author
+Anshul Sharma AI/ML Student | Developer
+
+⭐ Show Your Support
+If you like this project, give it a ⭐ on GitHub!
+
+Anshul sharma B.Tech (AI & ML) Student
+
 
 Open browser:
 
